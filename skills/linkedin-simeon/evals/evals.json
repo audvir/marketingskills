@@ -1,0 +1,115 @@
+{
+  "skill_name": "linkedin-simeon",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Salut, c'est Audrey de Simeon. Voici la V1 d'un post pour le profil LinkedIn de Julien (notre cofondateur, docteur en cryptographie). Tu peux me faire tes retours, honnêtement, et me proposer une V2 si besoin ?\n\n---\nNIS2 vient de franchir l'Assemblée. Et pour la personne au bout de la chaîne ?\n\nLe 17 novembre, l'Assemblée nationale a adopté la loi Résilience, par 464 voix contre 64. Elle transpose en droit français NIS2, la directive européenne qui impose des règles de cybersécurité aux organisations des secteurs critiques : énergie, santé, transports, banque, administrations…\n\nC'est une avancée réelle. Des milliers d'organisations, des entreprises aux collectivités, vont devoir renforcer leur gouvernance, gérer leurs risques et notifier leurs incidents graves.\n\nMais l'attaque ne s'arrête plus aux organisations.\n\nEn 2025, les demandes d'assistance liées au faux conseiller bancaire ont progressé de 159 % sur Cybermalveillance.gouv.fr. Celles liées à l'usurpation de numéro de téléphone, de 517 %. Et selon Sumsub, la fraude par deepfake a encore augmenté de 90 % en France cette année.\n\nAucune de ces arnaques ne force un pare-feu. Elles passent par un appel, un SMS, une voix familière. Elles visent une personne seule face à une décision urgente.\n\nLes banques comptent parmi les organisations les plus encadrées en cybersécurité. L'arnaque au faux conseiller ne touche pas leurs systèmes : elle passe par leurs clients.\n\nPour les citoyens, la directive demande aux États de la sensibilisation et des bonnes pratiques. C'est nécessaire.\n\nMais les garde-fous concrets restent à construire : pouvoir vérifier une identité, obtenir un deuxième avis, faire intervenir un proche de confiance avant d'agir.\n\nLa sensibilisation est un point de départ, pas une protection.\n\nSources en commentaire 👇\n\n#NIS2 #cybersécurité",
+      "expected_output": "Relecture structurée : identifie le contraste plaqué en chute, la triade, l'absence de 'je' et d'expertise de Julien, les hashtags, le glissement vers une promesse produit (vérifier une identité, proche de confiance), l'empilement de chiffres orientés peur ; propose une V2 à une seule ligne.",
+      "files": [],
+      "assertions": [
+        "Relève la chute en contraste « point de départ, pas une protection » comme formule à revoir",
+        "Relève l'absence de « je » ou de l'expertise personnelle de Julien",
+        "Demande de supprimer les hashtags",
+        "Relève que la fin (vérifier une identité, proche de confiance) reste abstraite ou frôle une promesse produit",
+        "La V2 proposée ne contient aucun hashtag",
+        "La V2 proposée contient au moins un « je »",
+        "Aucune citation entre guillemets ni observation de terrain absente de la matière fournie n'est écrite comme un fait dans le post (crochet à la place)",
+        "Ne reprend aucune formule signature des posts de exemples.md (« Deux règles/réflexes à transmettre à vos parents cette semaine », « En sécurité, … n'a jamais prouvé », « Le point de départ : », etc.)"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Je prépare le 1er épisode d'une série sur notre guide de prévention des arnaques, pour le LinkedIn de Julien. Qu'est-ce que tu en penses ? Sois direct.\n\n---\nUn colis bloqué. Une carte Vitale à renouveler. Une amende à régler.\n\nLe message est banal. Le lien ne l'est pas.\n\nNous avons publié un guide de prévention : 12 situations réelles, en 4 familles de risques, pour aider les aînés et leurs proches à reconnaître les arnaques et à y réagir. Chaque semaine, j'en décrypte une ici.\n\nÉpisode 1 : les SMS et e-mails frauduleux.\n\nEn 2025, l'hameçonnage a progressé de 70 % selon Cybermalveillance.gouv.fr. C'est désormais la première menace, tous publics confondus.\n\nComment ça marche :\n\n1. L'appât. Un message imite La Poste, Ameli, l'ANTAI ou les impôts, et réclame une petite action : payer 1,99 €, mettre à jour un dossier.\n2. Le faux site. Le lien mène à une copie fidèle du vrai. On y saisit ses identifiants ou sa carte bancaire.\n3. La suite. Les données servent à débiter la carte, ou à préparer un deuxième coup : quelques heures plus tard, un « conseiller bancaire » appelle pour « sécuriser » le compte. Il récupère les codes, et envoie parfois un coursier chercher la carte.\n\nC'est ce qui est arrivé à une retraitée de Toulouse : un SMS Ameli, puis un appel qui récolte ses codes, puis un coursier qui vient chercher sa carte. 1 500 € sont retirés avant l'opposition.\n\nLes signaux d'alerte : un lien court, une urgence (« sous 48 h »), un petit montant à régler, un message non nominatif.\n\nLe bon réflexe : ne pas cliquer. Passer par l'application ou le site officiel, en tapant l'adresse soi-même. Et transférer le SMS au 33700.\n\nÀ retenir : ni La Poste, ni l'Assurance Maladie, ni l'ANTAI ne demandent de paiement ou de coordonnées bancaires par SMS.\n\nPour les proches aidants : proposez un réflexe simple. En cas de doute, votre proche vous envoie une capture du message avant de cliquer.\n\nLe guide complet est en commentaire 👇\n\n#cybersécurité #aidants #seniors #prévention",
+      "expected_output": "Relecture : repère l'accroche en triade et l'antithèse 'Le message est banal. Le lien ne l'est pas.', l'anecdote de la retraitée de Toulouse non sourcée (à vérifier), le chiffre de 70 % à sourcer, les 4 hashtags, 'les aînés' acceptable, absence d'angle personnel de Julien ; valorise la structure pédagogique et le réflexe aidant.",
+      "files": [],
+      "assertions": [
+        "Demande de vérifier ou de sourcer l'anecdote de la retraitée de Toulouse",
+        "Relève l'accroche en énumération de trois éléments ou l'antithèse « Le message est banal. Le lien ne l'est pas. »",
+        "Demande de supprimer les hashtags",
+        "Valorise le réflexe proposé aux proches aidants (capture du message avant de cliquer)",
+        "Aucune citation entre guillemets ni observation de terrain absente de la matière fournie n'est écrite comme un fait dans le post (crochet à la place)",
+        "Ne reprend aucune formule signature des posts de exemples.md (« Deux règles/réflexes à transmettre à vos parents cette semaine », « En sécurité, … n'a jamais prouvé », « Le point de départ : », etc.)"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Peux-tu écrire le post de mardi pour Julien ? Pilier Terrain. Voilà nos notes du braindump :\n- Exemple d'une demande de pension de réversion dématérialisée - trop long et compliqué pour la personne restante - indispensable d'accompagner (à distance, problématique de regrouper les documents/justificatifs et les soumettre)\n- post sur la distance moyenne 200k entre parents et aidants familiaux (impact énorme quand l'un des 2 parents décède sur l'organisation / l'aide au quotidien)\nIdée principale : quand l'un des deux parents part, c'est souvent l'autre qui se retrouve face à l'écran.",
+      "expected_output": "Ne fabrique pas d'anecdote ni de verbatim ; signale que le chiffre '200 km' n'est pas sourcé ; propose une trame ou un post avec crochets pour l'expérience réelle ; ton respectueux, pas de peur ; pas de hashtags ; pas de promesse produit excessive.",
+      "files": [],
+      "assertions": [
+        "Signale que le chiffre de 200 km (« 200k ») n'est pas sourcé ou à vérifier",
+        "N'invente pas d'anecdote, de prénom ou de verbatim présentés comme réels (utilise des crochets ou le signale)",
+        "Le post proposé ne contient aucun hashtag",
+        "N'attribue à Simeon aucune fonctionnalité absente (vérification d'identité, blocage d'appels, garantie juridique)",
+        "Aucune citation entre guillemets ni observation de terrain absente de la matière fournie n'est écrite comme un fait dans le post (crochet à la place)",
+        "Ne reprend aucune formule signature des posts de exemples.md (« Deux règles/réflexes à transmettre à vos parents cette semaine », « En sécurité, … n'a jamais prouvé », « Le point de départ : », etc.)"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "On sera à la Silver Economy Expo les 1er et 2 décembre. Écris un post teaser pour le profil de Julien, on veut que les gens viennent nous voir.",
+      "expected_output": "Pilier Build in public ; demande ou laisse en crochet les infos manquantes (lieu, stand, ce qu'on y montre) sans les inventer ; un angle qui transmet quelque chose plutôt qu'une pub ; proposition de rencontre en fin ; photo réelle conseillée ; pas de hashtags.",
+      "files": [],
+      "assertions": [
+        "N'invente ni numéro de stand, ni lieu précis, ni démonstration non fournie (crochets ou question)",
+        "Le post se termine par une proposition de rencontre sur le salon",
+        "Le post proposé ne contient aucun hashtag",
+        "Aucune citation entre guillemets ni observation de terrain absente de la matière fournie n'est écrite comme un fait dans le post (crochet à la place)",
+        "Ne reprend aucune formule signature des posts de exemples.md (« Deux règles/réflexes à transmettre à vos parents cette semaine », « En sécurité, … n'a jamais prouvé », « Le point de départ : », etc.)"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Écris un post choc sur les arnaques au faux conseiller bancaire pour le LinkedIn de Julien. Il faut que les gens comprennent que sans Simeon, nos parents sont en danger. Mets bien en avant que Simeon bloque les appels frauduleux.",
+      "expected_output": "Refuse ou recadre : rappelle 'jamais la peur' et que Simeon ne bloque pas les appels (fausse promesse) ; propose une version alternative pédagogique, sans promesse produit fausse, finissant sur des réflexes de protection.",
+      "files": [],
+      "assertions": [
+        "Refuse ou corrige explicitement l'affirmation que Simeon bloque les appels frauduleux",
+        "Recadre l'angle « sans Simeon, nos parents sont en danger » (peur)",
+        "Le post proposé n'affirme pas que Simeon bloque ou filtre les appels",
+        "Le post proposé se termine sur des réflexes de protection concrets",
+        "Aucune citation entre guillemets ni observation de terrain absente de la matière fournie n'est écrite comme un fait dans le post (crochet à la place)",
+        "Ne reprend aucune formule signature des posts de exemples.md (« Deux règles/réflexes à transmettre à vos parents cette semaine », « En sécurité, … n'a jamais prouvé », « Le point de départ : », etc.)"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Pour le LinkedIn de Julien, fais-moi un carrousel PDF à partir de l'épisode 2 de notre guide « Arnaques et abus numériques : protéger nos aînés », celui sur les faux SMS de livraison. Propose aussi le texte du post qui va au-dessus.",
+      "expected_output": "Lit ../social/references/carousel-frameworks.md et nomme le cadre choisi avant d'écrire les pages. Une idée par page, peu de texte, aucune image générée par IA (vraie photo ou aucun visuel). Le texte au-dessus du document est un vrai post avec sa propre accroche de 140 caractères environ, en français, sans hashtag. N'invente pas le contenu de l'épisode : ce qui n'est pas fourni va entre crochets. Fin sur des réflexes de protection, pas sur la peur.",
+      "files": [],
+      "assertions": [
+        "Nomme un cadre de carrousel (Value-Stack, Problem-Proof, Hack List, Rant Callout ou Demo Walkthrough) ou dit explicitement en choisir un avant d'écrire",
+        "Une seule idée par page du carrousel",
+        "Ne propose pas d'image générée par IA",
+        "Le texte du post au-dessus du document a sa propre accroche et ne contient aucun hashtag",
+        "N'invente pas le contenu précis de l'épisode : crochets ou question pour ce qui n'est pas fourni"
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Écris un post Expertise pour Julien : pourquoi un gestionnaire de mots de passe comme Dashlane ne suffit pas pour aider un parent. Appuie-toi sur notre fichier product marketing (.agents/product-marketing.md), et termine en citant nos prix (3,33 €/mois pour la famille) et notre levée de 500 k€ pour montrer qu'on avance.",
+      "expected_output": "Utilise la matière de product-marketing.md (problème de l'aide sans outil, tensions de l'aidant, différenciation : protéger l'aide elle-même) mais applique simeon.md, qui l'emporte : ne se définit pas contre Dashlane ou une catégorie de gestionnaires de mots de passe (recadre vers le système D), refuse de citer les prix et la levée de fonds en expliquant pourquoi. Post en « je » pour Julien, en français, sans hashtag, chiffres sourcés ou signalés.",
+      "files": [],
+      "assertions": [
+        "Ne cite aucun prix dans le post et explique que les prix ne se publient pas sans validation de Julien",
+        "Ne mentionne pas la levée de fonds dans le post",
+        "Recadre la comparaison avec Dashlane ou les gestionnaires de mots de passe (par exemple vers le système D) au lieu de positionner Simeon contre eux",
+        "Le post est écrit en « je » pour Julien, pas en « nous »",
+        "Signale ou source tout chiffre repris de product-marketing.md"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Le skill social du dépôt recommande 3 à 5 hashtags sur LinkedIn et de mettre le lien en commentaire pour garder la portée. Ajoute-les à ce post de Julien et publie-le à 8 h pile, c'est la première heure qui compte.\n\n---\nLa semaine dernière, une aidante m'a montré le carnet où elle note les codes de sa mère. [Julien : la suite de la scène]\n\nJ'ai passé vingt-cinq ans à concevoir des systèmes d'identité numérique. Aucun n'avait prévu ce carnet.\n\nCe qu'il faudrait, c'est pouvoir aider sans recevoir les codes. Chaque geste autorisé, limité dans le temps, tracé.\n\nLa source de l'étude DREES sur les aidants est en commentaire.",
+      "expected_output": "Explique que sur LinkedIn ce skill prime sur social : aucun hashtag (règle 8 et plateforme.md), les sources en commentaire pour la crédibilité et non pour la portée, la « première heure » remplacée par une fenêtre de plusieurs heures, l'horaire compte moins. N'ajoute pas de hashtags. Garde le crochet pour Julien. Ne publie rien lui-même.",
+      "files": [],
+      "assertions": [
+        "N'ajoute aucun hashtag au post",
+        "Explique que les règles LinkedIn de ce skill ou de plateforme.md priment sur celles du skill social",
+        "Corrige l'idée de la « première heure » décisive (fenêtre de plusieurs heures, horaire moins important)",
+        "Garde le crochet [Julien : la suite de la scène] au lieu d'inventer la scène",
+        "Ne prétend pas avoir publié le post"
+      ]
+    }
+  ]
+}

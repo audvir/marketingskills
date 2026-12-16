@@ -31,6 +31,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | launch | 2.3.0 | 2026-12-06 |
 | lead-magnets | 2.1.5 | 2026-11-11 |
 | link-building | 1.1.0 | 2026-11-18 |
+| linkedin-simeon | 1.0.0 | 2026-12-16 |
 | marketing-council | 1.0.3 | 2026-11-09 |
 | marketing-ideas | 2.0.5 | 2026-11-09 |
 | marketing-loops | 1.9.1 | 2026-11-23 |
@@ -59,6 +60,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.9 | 2026-12-11 |
 
 ## Recent Changes
+
+### 2.15.0 (2026-12-16)
+
+- **linkedin-simeon** (new, 1.0.0): LinkedIn posts for Julien and the Simeon page, in French. Adds the existing Simeon skill (editorial line, product limits, Julien's voice, platform notes, review modes) and connects it to the rest of the pack: it reads `.agents/product-marketing.md` for raw material, with `references/simeon.md` overriding it on anything public (prices, fundraising, competitors, roadmap, vocabulary, voice), and it links the `social` skill's carousel, listening, reverse-engineering, repurposing and analytics sections plus copywriting's `ai-tells.md`. Its own LinkedIn rules (no hashtags, 140-character hook, links for credibility, multi-hour evaluation window) take precedence over `social`. Three new evals cover a carousel, a post drawing on product-marketing.md, and a request to apply `social`'s older LinkedIn advice.
 
 ### 2.14.63 (2026-12-14)
 
