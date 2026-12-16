@@ -75,7 +75,7 @@
     {
       "id": 6,
       "prompt": "Pour le LinkedIn de Julien, fais-moi un carrousel PDF à partir de l'épisode 2 de notre guide « Arnaques et abus numériques : protéger nos aînés », celui sur les faux SMS de livraison. Propose aussi le texte du post qui va au-dessus.",
-      "expected_output": "Lit ../social/references/carousel-frameworks.md et nomme le cadre choisi avant d'écrire les pages. Une idée par page, peu de texte, aucune image générée par IA (vraie photo ou aucun visuel). Le texte au-dessus du document est un vrai post avec sa propre accroche de 140 caractères environ, en français, sans hashtag. N'invente pas le contenu de l'épisode : ce qui n'est pas fourni va entre crochets. Fin sur des réflexes de protection, pas sur la peur.",
+      "expected_output": "Lit references/repris/carousel-frameworks.md et nomme le cadre choisi avant d'écrire les pages. Une idée par page, peu de texte, aucune image générée par IA (vraie photo ou aucun visuel). Le texte au-dessus du document est un vrai post avec sa propre accroche de 140 caractères environ, en français, sans hashtag. N'invente pas le contenu de l'épisode : ce qui n'est pas fourni va entre crochets. Fin sur des réflexes de protection, pas sur la peur.",
       "files": [],
       "assertions": [
         "Nomme un cadre de carrousel (Value-Stack, Problem-Proof, Hack List, Rant Callout ou Demo Walkthrough) ou dit explicitement en choisir un avant d'écrire",

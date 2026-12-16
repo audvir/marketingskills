@@ -2,7 +2,7 @@
 name: linkedin-simeon
 description: "Rédaction, relecture, correction et planification des posts LinkedIn de Julien, cofondateur de Simeon, et de la page Simeon : idées, trame, V1, retours sur un brouillon collé, fautes, calendrier, réaction à une actu. Use whenever a LinkedIn post for Julien or Simeon is wanted, even without saying LinkedIn. Prefer it over social or copywriting for Simeon content: it carries Simeon's editorial line, product limits and Julien's voice."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # LinkedIn Simeon
@@ -241,23 +241,24 @@ position reste sur le profil de Julien, qui peut la repartager sur la page.
 
 ---
 
-## Ce qu'on reprend du skill social
+## Ce qu'on reprend des skills social et copywriting
 
-Le skill `social` du même dépôt est générique, multiplateforme et en anglais. Quelques
-parties servent ici ; lis-les quand le cas se présente, et applique-les en français, avec
-les règles de ce skill.
+Quelques fichiers des skills `social` et `copywriting` du même dépôt servent ici. Ils sont
+copiés dans `references/repris/`, pour que ce skill fonctionne seul, même installé sans les
+autres. Ils sont en anglais : lis-les quand le cas se présente, et applique-les en français,
+avec les règles de ce skill.
 
 | Besoin | Fichier | Adaptation pour Simeon |
 |---|---|---|
-| Un carrousel (document PDF), par exemple un épisode du guide des arnaques | `../social/references/carousel-frameworks.md` | Choisis le cadre avant d'écrire. Une idée par page, peu de texte, aucune image générée par IA. Le texte au-dessus du document est un vrai post, avec sa propre accroche. |
-| Trouver une actualité ou des posts à commenter | `../social/references/listening.md` | Une actualité trouvée passe ensuite par `references/actualite.md` (fraîcheur, sources, statut des faits). |
-| Étudier les posts d'autres experts (cyber, silver économie, aidance) | `../social/references/reverse-engineering.md` | Pour comprendre ce qui marche, jamais pour reprendre des formules. |
-| Décliner une matière longue (salon, guide, webinaire, entretien) en plusieurs posts | `../social/SKILL.md`, section « Content Repurposing System » | Chaque post garde une seule histoire et un pilier. |
-| Routine de commentaires et bilan des statistiques après six semaines | `../social/SKILL.md`, sections « Engagement Strategy » et « Analytics & Optimization » | Suivre les enregistrements et les réponses retenues pour 1 000 impressions plutôt que les réactions. |
-| Liste plus longue de marqueurs d'IA | `../copywriting/references/ai-tells.md` | Complète la section 5 de `references/ecriture.md`, qui reste la référence en français. |
+| Un carrousel (document PDF), par exemple un épisode du guide des arnaques | `references/repris/carousel-frameworks.md` | Choisis le cadre avant d'écrire. Une idée par page, peu de texte, aucune image générée par IA. Le texte au-dessus du document est un vrai post, avec sa propre accroche. |
+| Trouver une actualité ou des posts à commenter | `references/repris/listening.md` et son modèle `references/repris/listening-sources-template.md` | Une actualité trouvée passe ensuite par `references/actualite.md` (fraîcheur, sources, statut des faits). |
+| Étudier les posts d'autres experts (cyber, silver économie, aidance) | `references/repris/reverse-engineering.md` | Pour comprendre ce qui marche, jamais pour reprendre des formules. |
+| Décliner une matière longue (salon, guide, webinaire, entretien) en plusieurs posts ; routine de commentaires ; bilan des statistiques après six semaines | `references/repris/repurposing-engagement.md` | Chaque post garde une seule histoire et un pilier. Suivre les enregistrements et les réponses retenues pour 1 000 impressions plutôt que les réactions. |
+| Liste plus longue de marqueurs d'IA | `references/repris/ai-tells.md` | Complète la section 5 de `references/ecriture.md`, qui reste la référence en français. |
 
-**Sur LinkedIn, ce skill prime sur `social`.** Ses fichiers sur la plateforme sont plus
-anciens que `references/plateforme.md`. En particulier, ignore dans `social` :
+**Sur LinkedIn, ce skill prime sur `social`.** Si le skill `social` est aussi installé, ses
+fichiers sur la plateforme sont plus anciens que `references/plateforme.md`. En particulier,
+ignore dans `social` et dans les fichiers repris :
 - les 3 à 5 hashtags recommandés : ici, aucun (règle 8) ;
 - les 210 caractères avant « voir plus » : ici, 140 (règle 7) ;
 - le lien en commentaire « pour la portée » : ici, les sources vont en commentaire pour la
@@ -265,8 +266,8 @@ anciens que `references/plateforme.md`. En particulier, ignore dans `social` :
 - la « première heure décisive » et les horaires fixes : voir `references/plateforme.md` ;
 - les sondages présentés comme utiles : ici, à éviter ;
 - le rythme de 3 à 5 posts par semaine : ici, le rythme des trois piliers ;
-- les gabarits de `../social/references/post-templates.md`, qui finissent par une question
-  plaquée : n'en reprends pas la chute.
+- les gabarits de post de `social`, qui finissent par une question plaquée : n'en reprends
+  pas la chute.
 
 ---
 
@@ -300,4 +301,4 @@ Repasse ces questions. Une seule réponse non, et le post n'est pas prêt.
 | `references/actualite.md` | dès qu'un post réagit à une actualité ou cite un chiffre externe |
 | `references/plateforme.md` | pour une question de format, de longueur, d'horaire ou d'algorithme |
 | `references/exemples.md` | pour calibrer une relecture : un cas complet, du brouillon au post final |
-| `../social/…` et `../copywriting/references/ai-tells.md` | selon le besoin, voir « Ce qu'on reprend du skill social » |
+| `references/repris/…` | selon le besoin, voir « Ce qu'on reprend des skills social et copywriting » |

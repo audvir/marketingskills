@@ -31,7 +31,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | launch | 2.3.0 | 2026-12-06 |
 | lead-magnets | 2.1.5 | 2026-11-11 |
 | link-building | 1.1.0 | 2026-11-18 |
-| linkedin-simeon | 1.0.0 | 2026-12-16 |
+| linkedin-simeon | 1.1.0 | 2026-12-16 |
 | marketing-council | 1.0.3 | 2026-11-09 |
 | marketing-ideas | 2.0.5 | 2026-11-09 |
 | marketing-loops | 1.9.1 | 2026-11-23 |
@@ -60,6 +60,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.9 | 2026-12-11 |
 
 ## Recent Changes
+
+### 2.15.1 (2026-12-16)
+
+- **linkedin-simeon** (1.0.0 → 1.1.0): works on its own. The `social` and `copywriting` files it uses are copied into `references/repris/` (carousel frameworks, listening and its template, reverse engineering, ai-tells, and an extract of social's repurposing, engagement and analytics sections), with links fixed, so the skill keeps them when uploaded alone to claude.ai or Mistral Vibe, where skills can't read each other's folders.
 
 ### 2.15.0 (2026-12-16)
 
